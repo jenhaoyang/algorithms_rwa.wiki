@@ -1,5 +1,6 @@
 # Pseudocode
 - 介於人類語言以及電腦語言之間
+- 粗體字代表演算法(圖片裡的CreateArray也是演算法)
 - CamelCase
 - 用 ->代表 output 
 - 用 <- 代表assignment
